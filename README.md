@@ -11,5 +11,5 @@
 
 <footer>
 Link do Projeto:
-<p></p>
+<p>https://eric-takeda.github.io/Filmes-e-Series/</p>
 </footer>
